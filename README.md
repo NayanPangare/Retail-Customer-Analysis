@@ -105,12 +105,21 @@ The following analyses were performed:
 
 ## 📁 Project Structure
 
-```
 Retail-Customer-Analysis/
-
-│── customer_analysis.ipynb
-│── customer_data.csv
-│── README.md
+│
+├── README.md
+├── Retail_Customer_Analysis.ipynb
+├── customer_data.csv
+├── requirements.txt
+└── images/
+    ├── age_distribution.png
+    ├── gender_distribution.png
+    ├── customer_distribution_by_location.png
+    ├── revenue_by_location.png
+    ├── revenue_by_gender.png
+    ├── revenue_by_age_group.png
+    ├── top10_customers.png
+    └── customer_segmentation_bar.png
 ```
 
 ---
