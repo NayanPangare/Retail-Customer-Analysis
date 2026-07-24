@@ -233,7 +233,6 @@ Run all cells to reproduce the analysis.
 
 **Nayan Pangare**
 
-Aspiring Data Scientist
 
 **Skills**
 
