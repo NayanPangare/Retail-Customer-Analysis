@@ -1,16 +1,25 @@
 # 🛍️ Retail Customer Analysis using Python
 
-## 📌 Project Overview
-
-This project analyzes retail customer data to understand customer demographics, purchasing behavior, and spending patterns. The objective is to transform raw customer data into meaningful business insights that can help businesses make data-driven decisions.
-
-This project demonstrates the complete Data Analysis workflow, including data cleaning, exploratory data analysis (EDA), visualization, and business recommendations.
+A complete **Exploratory Data Analysis (EDA)** project built using **Python, Pandas, NumPy, and Matplotlib** to analyze customer demographics and purchasing behavior. This project transforms raw customer data into meaningful business insights through data cleaning, visualization, and storytelling.
 
 ---
 
-## 🎯 Project Objective
+# 🚀 Project Overview
 
-The main objectives of this project are:
+This project demonstrates the complete Data Analysis workflow, including:
+
+- ✅ Data Cleaning
+- ✅ Exploratory Data Analysis (EDA)
+- ✅ Data Visualization
+- ✅ Customer Segmentation
+- ✅ Business Insights
+- ✅ Business Recommendations
+
+---
+
+# 🎯 Project Objective
+
+The primary objectives of this project are:
 
 - Understand customer demographics.
 - Analyze customer spending behavior.
@@ -18,39 +27,41 @@ The main objectives of this project are:
 - Compare revenue across different locations.
 - Analyze revenue by gender and age group.
 - Segment customers based on spending.
-- Provide actionable business recommendations.
+- Generate actionable business recommendations.
 
 ---
 
-## 📂 Dataset Information
+# 📂 Dataset Information
 
-The dataset contains customer information with the following columns:
+The dataset contains the following customer information:
 
 | Column Name | Description |
 |-------------|-------------|
 | CustomerID | Unique customer identifier |
 | Age | Customer age |
-| Gender | Male/Female |
+| Gender | Customer gender |
 | Location | Customer location |
 | TotalPurchases | Number of purchases |
-| TotalAmountSpent | Total amount spent by customer |
+| TotalAmountSpent | Total amount spent |
 | LastPurchaseDate | Most recent purchase date |
 
 ---
 
-## 🛠️ Technologies Used
+# 🛠️ Technologies Used
 
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Jupyter Notebook
+| Technology | Purpose |
+|------------|---------|
+| Python | Programming Language |
+| Pandas | Data Cleaning & Analysis |
+| NumPy | Numerical Operations |
+| Matplotlib | Data Visualization |
+| Jupyter Notebook | Development Environment |
 
 ---
 
-## 📊 Project Workflow
+# 📊 Project Workflow
 
-```
+```text
 Business Understanding
         ↓
 Dataset Exploration
@@ -68,7 +79,39 @@ Business Recommendations
 
 ---
 
-## 📈 Exploratory Data Analysis Performed
+# 📊 Project Visualizations
+
+## Customer Age Distribution
+
+![Customer Age Distribution](images/age_distribution.png)
+
+---
+
+## Revenue by Location
+
+![Revenue by Location](images/revenue_by_location.png)
+
+---
+
+## Revenue by Gender
+
+![Revenue by Gender](images/revenue_by_gender.png)
+
+---
+
+## Top 10 Customers by Spending
+
+![Top Customers](images/top10_customers.png)
+
+---
+
+## Customer Segmentation
+
+![Customer Segmentation](images/customer_segmentation_bar.png)
+
+---
+
+# 📈 Exploratory Data Analysis Performed
 
 The following analyses were performed:
 
@@ -83,28 +126,41 @@ The following analyses were performed:
 
 ---
 
-## 💡 Key Business Insights
+# 🌟 Project Highlights
+
+- Performed complete Data Cleaning and Exploratory Data Analysis.
+- Visualized customer demographics and purchasing behavior.
+- Compared revenue across different locations.
+- Analyzed revenue contribution by gender and age groups.
+- Identified top spending customers.
+- Segmented customers into Low, Medium, and High spenders.
+- Generated business insights and recommendations.
+
+---
+
+# 💡 Key Business Insights
 
 - Customer distribution varies across different locations.
 - Some locations generate significantly higher revenue than others.
 - Revenue contribution differs across customer demographics.
-- A small group of customers contributes a large share of revenue.
+- A small percentage of customers contribute a large share of total revenue.
 - Customer segmentation helps identify High, Medium, and Low-value customers.
 
 ---
 
-## ✅ Business Recommendations
+# ✅ Business Recommendations
 
 - Focus marketing efforts on high-revenue locations.
 - Reward high-value customers through loyalty programs.
 - Encourage medium spenders with personalized offers.
 - Increase engagement of low spenders through promotional campaigns.
-- Continuously monitor customer purchasing behavior to improve business decisions.
+- Continuously monitor customer purchasing behavior for better business decisions.
 
 ---
 
-## 📁 Project Structure
+# 📁 Project Structure
 
+```text
 Retail-Customer-Analysis/
 │
 ├── README.md
@@ -124,55 +180,69 @@ Retail-Customer-Analysis/
 
 ---
 
-## 🚀 How to Run the Project
+# 🚀 How to Run the Project
 
-1. Clone this repository.
-
-```bash
-git clone <repository-link>
-```
-
-2. Install the required libraries.
+### Clone the repository
 
 ```bash
-pip install pandas numpy matplotlib
+git clone https://github.com/NayanPangare/Retail-Customer-Analysis.git
 ```
 
-3. Open the Jupyter Notebook.
+### Navigate to the project directory
+
+```bash
+cd Retail-Customer-Analysis
+```
+
+### Install required libraries
+
+```bash
+pip install -r requirements.txt
+```
+
+### Launch Jupyter Notebook
 
 ```bash
 jupyter notebook
 ```
 
-4. Open
+### Open
 
 ```
-customer_analysis.ipynb
+Retail_Customer_Analysis.ipynb
 ```
 
-5. Run all cells.
+Run all cells to reproduce the analysis.
 
 ---
 
-## 🎯 Skills Demonstrated
+# 💼 Skills Demonstrated
 
 - Python Programming
 - Data Cleaning
 - Exploratory Data Analysis (EDA)
 - Data Visualization
-- Business Analysis
 - Customer Segmentation
+- Business Analysis
 - Data Storytelling
 - Business Recommendation Generation
 
 ---
 
-## 👨‍💻 Author
+# 👨‍💻 Author
 
-**Nayan**
+**Nayan Pangare**
 
-Aspiring Data Scientist | Python | Pandas | Machine Learning
+Aspiring Data Scientist
+
+**Skills**
+
+- Python
+- Pandas
+- NumPy
+- Machine Learning
+- Data Analysis
 
 ---
 
-⭐ If you found this project useful, feel free to star the repository.
+⭐ If you found this project useful, consider giving it a **Star** on GitHub!
